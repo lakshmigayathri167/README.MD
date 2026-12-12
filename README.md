@@ -102,4 +102,4 @@ The project highlights the importance of exploratory data analysis, preprocessin
 
 ## 11. Author
 
-Created as a Machine Learning Classification Project.
+K Lakshmi Gayathri.
